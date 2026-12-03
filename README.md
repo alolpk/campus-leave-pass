@@ -254,7 +254,7 @@ sqlite3 /opt/leavepass/leavepass.db "VACUUM INTO '/opt/leavepass/backups/leavepa
 | 学习、研究、内部使用、按 AGPL-3.0 开源分发 | [GNU AGPL-3.0](LICENSE) |
 | 闭源分发、闭源 SaaS、嵌入专有产品 | [商业许可](LICENSE-COMMERCIAL.md) |
 
-Copyright (C) 2026 1581lzh
+Copyright (C) 2026 alolpk
 
 - 开源许可：[LICENSE](LICENSE)（AGPL-3.0 全文）。
 - 商业许可说明与联系方式：[LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)，邮箱 **lolpk4134@qq.com**。
