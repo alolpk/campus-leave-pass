@@ -1,6 +1,6 @@
 # 商业许可（Commercial License）
 
-Copyright (C) 2026 1581lzh
+Copyright (C) 2026 alolpk
 
 本项目采用 **双许可（dual licensing）**：
 
